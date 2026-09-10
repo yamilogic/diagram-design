@@ -22,6 +22,8 @@ import sys
 import urllib.request
 import urllib.error
 
+import utils.transport
+import utils.session
 REPO = pathlib.Path(__file__).resolve().parent.parent
 
 MD_OUT = REPO / "skills" / "diagram-design" / "references" / "primitive-icons.md"
